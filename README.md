@@ -6,7 +6,8 @@
 
 Construyo aplicaciones web y convierto datos en decisiones.
 
-- Estudiante de Ingeniería Informática en la **UMSS** · **Medalla de Oro 2026** al mejor promedio de la carrera
+- Termino Ingeniería Informática en la **UMSS** en diciembre de 2026 con **egreso por excelencia académica** · **Medalla de Oro 2026** al mejor promedio de la carrera
+- Escribo un **paper científico** con tutoría del Dr. Tom Schrijvers, de **KU Leuven** (Bélgica), sobre la digitalización de código fuente escrito a mano
 - Fui asistente de cátedra de **Introducción a la Programación** y **Teoría de Grafos** (2024–2025)
 - Hice mi pasantía en **MAXAM FANEXA** y desarrollo sistemas full stack como freelance para negocios locales
 - Me muevo entre el desarrollo web (React, Node.js, PostgreSQL) y el análisis de datos (Python, SQL, Power BI)
@@ -16,7 +17,7 @@ Construyo aplicaciones web y convierto datos en decisiones.
 
 <p align="center">
   <a href="https://mateomerino14.github.io/PORTAFOLIO/#stack">
-    <img src="https://skillicons.dev/icons?i=js,ts,py,java,rust,c,cpp,cs,r,html,css,react,vue,astro,angular,tailwind,electron,tauri,qt,nodejs,express,nestjs,postgres,supabase,firebase,mysql,sqlite,mongodb,sklearn,git,githubactions,docker,ansible,linux,vitest,postman,figma,threejs,blender,godot&theme=dark&perline=9" alt="Lenguajes y herramientas"/>
+    <img src="https://skillicons.dev/icons?i=js,ts,py,java,rust,c,cpp,cs,r,html,css,react,vue,astro,angular,tailwind,svelte,electron,tauri,qt,nodejs,express,nestjs,dotnet,postgres,supabase,firebase,mysql,sqlite,mongodb,sklearn,git,githubactions,docker,ansible,linux,vitest,postman,figma,threejs,blender,godot&theme=dark&perline=9" alt="Lenguajes y herramientas"/>
   </a>
 </p>
 
@@ -52,6 +53,20 @@ Construyo aplicaciones web y convierto datos en decisiones.
 ### Proyectos destacados
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/mateomerino14/barberia">Barbería</a></strong><br/>
+      <sub>Proyecto propio · <a href="https://barberia-mat13.vercel.app">Demo en vivo</a></sub><br/><br/>
+      Reservas de turnos desde el celular sin crear cuenta, con panel para la agenda, los barberos, los servicios y los horarios.<br/><br/>
+      <code>C#</code> <code>.NET</code> <code>SvelteKit</code> <code>PostgreSQL</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/mateomerino14/KUNTUR-LENGUAJE">Kuntur</a></strong><br/>
+      <sub>Proyecto propio · <a href="https://mateomerino14.github.io/KUNTUR-LENGUAJE/">Playground en vivo</a></sub><br/><br/>
+      Lenguaje de programación en español y quechua, con errores claros y un compilador propio a WebAssembly.<br/><br/>
+      <code>TypeScript</code> <code>WebAssembly</code> <code>Vitest</code>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <strong><a href="https://github.com/mateomerino14/OBSERVATORIO-PRECIOS-CBBA">Observatorio de Precios CBBA</a></strong><br/>
@@ -111,8 +126,8 @@ Construyo aplicaciones web y convierto datos en decisiones.
   <tr>
     <td width="50%" valign="top">
       <strong>Prototipo HTR para código manuscrito</strong><br/>
-      <sub>Proyecto de Grado</sub><br/><br/>
-      Transcribe el código Java y Python escrito a mano en exámenes con herramientas de reconocimiento de escritura.<br/><br/>
+      <sub>Paper científico · KU Leuven</sub><br/><br/>
+      Transcribe el código Java y Python escrito a mano en exámenes con reconocimiento de escritura y corrige sus errores léxicos.<br/><br/>
       <code>Python</code> <code>TrOCR</code> <code>PaddleOCR</code> <code>Tesseract</code>
     </td>
     <td width="50%" valign="top">
