@@ -148,5 +148,6 @@ Construyo aplicaciones web y convierto datos en decisiones.
 <p align="center">
   <a href="https://mateomerino14.github.io/PORTAFOLIO/"><img src="https://img.shields.io/badge/Portafolio-7c86ff?style=for-the-badge&logo=googlechrome&logoColor=08090a" alt="Portafolio"/></a>
   <a href="mailto:mateomerino988@gmail.com"><img src="https://img.shields.io/badge/Correo-17181b?style=for-the-badge&logo=gmail&logoColor=4cc9f0" alt="Correo"/></a>
-  <a href="https://mateomerino14.github.io/PORTAFOLIO/cv-mateo-merino.pdf"><img src="https://img.shields.io/badge/Descargar%20CV-17181b?style=for-the-badge&logo=readdotcv&logoColor=4cc9f0" alt="Descargar CV"/></a>
+  <a href="https://mateomerino14.github.io/PORTAFOLIO/cv-mateo-merino.pdf"><img src="https://img.shields.io/badge/CV%20Español-17181b?style=for-the-badge&logo=readdotcv&logoColor=4cc9f0" alt="Descargar CV en español"/></a>
+  <a href="https://mateomerino14.github.io/PORTAFOLIO/cv-mateo-merino-en.pdf"><img src="https://img.shields.io/badge/CV%20English-17181b?style=for-the-badge&logo=readdotcv&logoColor=4cc9f0" alt="Download CV in English"/></a>
 </p>
